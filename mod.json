@@ -12,3 +12,7 @@
     "developer": "Zach",
     "description": "A powerful automatic Geometry Dash level decorator featuring 24+ styles, customizable colors, glow, outlines, and decoration generation."
 }
+,
+"dependencies": {
+    "geode.node-ids": ">=v1.23.3"
+}
