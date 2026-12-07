@@ -1,0 +1,29 @@
+name: Build Zach's Auto Deco
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "**"
+
+jobs:
+  build:
+    name: Android 64-bit Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build Geode mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: Android64
+
+      - name: Upload mod
+        uses: actions/upload-artifact@v7
+        with:
+          name: Zachs-Auto-Deco-Android
+          path: ${{ steps.build.outputs.build-output }}
+          
