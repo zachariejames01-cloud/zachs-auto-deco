@@ -1,18 +1,14 @@
 {
-    "geode": "$GEODE_VERSION",
+    "geode": "v5.11.2",
     "gd": {
-        "win": "2.2081",
-        "android": "2.2081",
-        "mac": "2.2081",
-        "ios": "2.2081"
+        "android": "2.2081"
     },
     "id": "zach.auto-deco",
     "name": "Zach's Auto Deco",
-    "version": "$MOD_VERSION",
+    "version": "1.0.0",
     "developer": "Zach",
-    "description": "A powerful automatic Geometry Dash level decorator featuring 24+ styles, customizable colors, glow, outlines, and decoration generation."
-}
-,
-"dependencies": {
-    "geode.node-ids": ">=v1.23.3"
+    "description": "Automatic Geometry Dash decoration with 24+ customizable styles.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    }
 }
